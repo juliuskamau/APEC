@@ -1,0 +1,58 @@
+:root {
+  color-scheme: light;
+  --apec-red: #ed174c;
+  --apec-red-accessible: #b20e38;
+  --apec-red-light: #ff829b;
+  --apec-blue: #1d5ca8;
+  --apec-blue-soft: #eaf1f9;
+  --ink: #102238;
+  --ink-soft: #34495c;
+  --muted: #647487;
+  --paper: #f5f4f0;
+  --white: #fff;
+  --line: rgba(16, 34, 56, .13);
+  --font-body: "Segoe UI", Arial, sans-serif;
+  --font-display: "Arial", "Segoe UI", sans-serif;
+  --content-width: 1280px;
+  --section-space: clamp(5rem, 10vw, 9.5rem);
+  --ease-out: cubic-bezier(.2, .75, .25, 1);
+}
+
+* { box-sizing: border-box; }
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6rem;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+body.menu-open { overflow: hidden; }
+
+img { display: block; max-width: 100%; }
+a { color: inherit; }
+button, input, textarea { font: inherit; }
+::selection { color: var(--white); background: var(--apec-blue); }
+
+:focus-visible {
+  outline: 3px solid var(--apec-red);
+  outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
