@@ -211,7 +211,8 @@
 .home-page .site-header.is-scrolled,
 .home-page .site-header.menu-is-open {
   border-color: rgba(16,34,56,.08);
-  background: rgba(245,244,240,.97);
+ /*  background: rgba(245,244,240,.97);*/
+  background: rgba(15, 31, 52 , .54);
   color: var(--ink);
   backdrop-filter: blur(14px);
 }
@@ -226,7 +227,7 @@
   color: var(--white);
 }
 .home-page .site-header.is-scrolled .nav-toggle,
-.home-page .site-header.menu-is-open .nav-toggle { border-color: var(--line); color: var(--ink); }
+.home-page .site-header.menu-is-open .nav-toggle { border-color: white; color: white; }
 .home-page .primary-nav {
   position: fixed;
   z-index: 1100;
